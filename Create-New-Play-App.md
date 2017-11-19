@@ -35,7 +35,8 @@ This will take a very long time the first time while downloading all dependencie
 6. Accept suggestions and continue
 7. Make sure you select Java 1.8 as you SDK (if the dropdown is empty click the button and select the home folder of your Java installation)
 8. Some magic stuff will happen and you project will be imported (will take several minutes)
-9. XXXX
+9. IntelliJ will continue downloading additional dependencies the first time, please wait
+10. Once download is done select `SBT` tab on right side, expand `root` and double click on `compile` (this will do the same as running `./sbt compile` from the Terminal app)
 
 You only need to do the import once. Now you can close and open you project directly from IntelliJ.
 
