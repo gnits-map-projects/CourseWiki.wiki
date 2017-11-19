@@ -65,7 +65,7 @@ Page below described different ways of getting Play Framework on you computer
 https://www.playframework.com/download
 
 The easiest way is probably:
-1. Download the `Play Java Starter Example`
+1. Download the `Play Java Starter Example` (from the link above)
 2. Copy the downloaded folder from the `Downloads` folder to your work directly
 3. Open Terminal app
 4. Change folder to you work directly `cd <my_home_folder>/play-java-seed`
@@ -80,3 +80,5 @@ chmod a+x ./sbt-dist/bin/sbt
 ./sbt run
 ```` 
 might take several minutes while downloading all dependencies
+
+Another option is to import the downloaded project into IntelliJ and run SBT from inside the IDE (described in the XXXX)
