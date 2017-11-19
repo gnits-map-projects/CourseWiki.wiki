@@ -5,27 +5,7 @@ This section described how to create, compile and run your Play app from:
 * The Command line
 * Inside IntelliJ
 
-
-
-The easiest way is probably:
-1. Download the `Play Java Starter Example` (from the link above)—
-2. Copy the downloaded folder from the `Downloads` folder to your work directly
-3. Open Terminal app
-4. Change folder to you work directly `cd <my_home_folder>/play-java-seed`
-5. You may need to make the `sbt` script executable, run the following commands
-````
-chmod a+x sbt
-chmod a+x ./sbt-dist/bin/sbt
-````
-6. Compile and run the project 
-````
-./sbt compile
-./sbt run
-```` 
-This will take a very long time the first time while downloading all dependencies (30-60 minutes)
-
-
-### Running Project from Command Line
+### Run project from Command Line
 
 1. Either clone and directly download the the template project from the link above
 2. Copy the downloaded folder from the `Downloads` folder to your work directly
@@ -45,7 +25,7 @@ chmod a+x ./sbt-dist/bin/sbt
 8. Open Safari web browser and type `http://localhost:9000`
 This will take a very long time the first time while downloading all dependencies (30-60 minutes)
 
-### Open sample project in IntelliJ
+### Run project in IntelliJ
 
 1. Either clone and directly download the the template project from the link above
 2. Open IntelliJ
