@@ -36,7 +36,9 @@ This will take a very long time the first time while downloading all dependencie
 7. Make sure you select Java 1.8 as you SDK (if the dropdown is empty click the button and select the home folder of your Java installation)
 8. Some magic stuff will happen and you project will be imported (will take several minutes)
 9. IntelliJ will continue downloading additional dependencies the first time, please wait
-10. Once download is done select `SBT` tab on right side, expand `root` and double click on `compile` (this will do the same as running `./sbt compile` from the Terminal app)
+10. Once download is done, select `SBT` tab on right side, expand `root` and double click on `compile` (this will do the same as running `./sbt compile` from the Terminal app)
+11. Double click on `run` to start your app
+12. Open Safari web browser and type `http://localhost:9000`
 
 You only need to do the import once. Now you can close and open you project directly from IntelliJ.
 
@@ -54,7 +56,9 @@ https://www.playframework.com/documentation/2.5.x/Anatomy
 ￼
 ### Compile, Test and Run
 * Open Termanal App
-* XXXX
-* YYYY
-* ZZZZ
+* `./sbt compile`
+* `./sbt test`
+* `./sbt run`
 * Open `http://localhost:9000/` in your web browser (Play compiles the code when you load it the first time)
+
+You can do the same things from inside IntelliJ
