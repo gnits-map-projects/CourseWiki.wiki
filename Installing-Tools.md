@@ -6,8 +6,8 @@ You can also install them on your provide laptop/PC if you want to work from out
 * Java 8 
 * Git
 * Postman
+* MySQL
 * Sequel Pro
-* SQL DB
 * IntelliJ
 * Play Framework
 
@@ -34,9 +34,12 @@ https://www.getpostman.com
 
 Drag the app from your Downloads folder to your Applications folder
 
-### SQL DB
+### MySQL
 
+Free SQL implementation    
+https://dev.mysql.com/downloads/mysql/ (download the DMG file)
 
+Install the file and follow the instructions **NOTE! Write down the random root password shown**
 
 ### Sequel Pro
 
@@ -56,4 +59,15 @@ Drag the app from your Downloads folder to your Applications folder
 
 ## Play Framework
 
-**TBD**
+Play Framework gets downloaded on-demand as a dependency when you build and run you Play backend application (it is not an application as such)
+
+Page below described different ways of getting Play Framework on you computer 
+https://www.playframework.com/download
+
+The easiest way is probably:
+1. Download the `Play Java Starter Example`
+2. Copy the downloaded folder from the `Downloads` folder to your work directly
+3. Open Terminal app
+4. Change folder to you work directly `cd <my_home_folder>/play-java-seed`
+5. Compile the project (will download Play Framework on-demand as a dependency). Please note that it will take several minutes the first time
+
