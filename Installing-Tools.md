@@ -6,6 +6,8 @@ You can also install them on your provide laptop/PC if you want to work from out
 * Java 8 
 * Git
 * Postman
+* Sequel Pro
+* SQL DB
 * IntelliJ
 * Play Framework
 
@@ -29,6 +31,18 @@ Postman is used to make Rest request and test your backend.
 It exists both as a Chrome plugin or standalone app.
 
 https://www.getpostman.com
+
+Drag the app from your Downloads folder to your Applications folder
+
+### SQL DB
+
+
+
+### Sequel Pro
+
+Free application for connecting and managing your SQL database
+
+https://www.sequelpro.com
 
 Drag the app from your Downloads folder to your Applications folder
 
