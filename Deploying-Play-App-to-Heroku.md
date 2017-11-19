@@ -11,7 +11,7 @@ We will put it in the source to make it easier for us
 
 1. Open your `application.config`
 2. Locate `play.crypto.secret="changeme"`
-3. Replace `changeme` with a random string e.g. "AB234SAFJD873SDW"
+3. Replace `changeme` with a random string e.g. `AB234SAFJD873SDW`
 4. Commit and push your code to Github
 
 ## Heroku
@@ -36,12 +36,12 @@ https://devcenter.heroku.com/articles/getting-started-with-scala#introduction
 6. Create a new backend on the cloud - `heroku create`
 7. Note down the url (this is where you can reach your app on internet)
 8. Run `git remote`.   Will show two remotes (origin and heroku)
-9. Make sure your project compiles before pushing it `activator compile`
+9. Make sure your project compiles before pushing it `XXXXX`
 10. Push to Heroku to deploy you code - `git push heroku master`
 11. Heroku will download all dependencies, build the backend from the source and start the app automatically. It will take a little while to download all the dependencies the first time (5-15 minutes)
 12. `heroku logs` - Check that your backend was started without issues - you might run into issues with your DB (see below for solution)
 13. `heroku open` will launch a web browser pointing to your backend (not useful in our case since it is a Rest service)
-14. Create a file with name `Procfile` in your root project folder to define how Heroku should start your backend (if file is provided it will be started as a web service by default, you do not need to provide a file)
+14. Create a file with name `Procfile` in your root project folder to define how Heroku should start your backend (if file is no provided it will be started as a web service by default, you do not need to provide a file)
 15. `heroku logs --tail` will continuously print the latest files
 16. Use Postman to send a request to one of your REST apis. Remember to use the new URL, e.g. `https://glacial-island-95041.herokuapp.com/hello/mattias`
 17. Look in the logs
@@ -51,11 +51,11 @@ https://devcenter.heroku.com/articles/getting-started-with-scala#introduction
 1. Create a `Procfile` in your root project folder    
 `  web: target/universal/stage/bin/<<YOUR_APP_NAME>> -Dhttp.port=${PORT}`    
  Replace <<YOUR_APP_NAME>> with your actual application name (found in `build.sbt` name parameter)    
-2. `activator compile stage` will package your code making it ready for running
+2. `XXXXX` will package your code making it ready for running
 3. `heroku local` will start your application locally
 4. Use Postman to send a request to one of your REST apis `  http://localhost:5000/hello/mattias`
 
-Good way to test before deploying. Same command as Heroku will run when after your pushed the source.
+Good way to test before deploying. Same command as Heroku will run after your pushed the source.
 
 ### Deploying new changes
 
