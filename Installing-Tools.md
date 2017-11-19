@@ -69,5 +69,14 @@ The easiest way is probably:
 2. Copy the downloaded folder from the `Downloads` folder to your work directly
 3. Open Terminal app
 4. Change folder to you work directly `cd <my_home_folder>/play-java-seed`
-5. Compile the project (will download Play Framework on-demand as a dependency). Please note that it will take several minutes the first time
-
+5. You may need to make the `sbt` script executable, run the following commands
+````
+chmod a+x sbt
+chmod a+x ./sbt-dist/bin/sbt
+````
+6. Compile and run the project 
+````
+./sbt compile
+./sbt run
+```` 
+might take several minutes while downloading all dependencies
