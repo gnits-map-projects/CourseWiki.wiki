@@ -5,15 +5,14 @@ You can also install them on your provide laptop/PC if you want to work from out
 
 * Java 8 
 * Git
-* Postman (Chrome plugin or standalone app)
-* Intellij (drag to you Application folder)
-* Playframework (`activator` command must be on your PATH)
+* Postman
+* IntelliJ
+* Play Framework
 
 ### Java 8
 
 run `java -version` in Terminal app to check the current version
 
-Download and install Java 8 if needed    
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 ### Git
@@ -22,10 +21,25 @@ Git is needed for source control
 
 run `git --version` in Terminal app check the current version
 
-Download and install if needed    
 https://git-scm.com/downloads
+
+### Postman
+
+Postman is used to make Rest request and test your backend.    
+It exists both as a Chrome plugin or standalone app.
+
+https://www.getpostman.com
+
+Drag the app from your Downloads folder to your Applications folder
 
 ### Intellij
 
-Download and install the free community edition    
+Download and install the free community edition.
+Update to the latest version if needed.    
 https://www.jetbrains.com/idea/
+
+Drag the app from your Downloads folder to your Applications folder
+
+## Play Framework
+
+**TBD**
