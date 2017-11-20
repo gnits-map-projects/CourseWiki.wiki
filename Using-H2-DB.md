@@ -1,13 +1,11 @@
-This wiki will describe how to connect you Play app with a database and how to permit your model objects.
+This wiki will describe how to connect you Play app with a database and how to persist your model objects.
 
 We will start by using the H2 DB. Easy to setup (with few dependencies) and good for development and testing. It should not be used in production
 
-### Databases
+## Configure H2 DB
 
-* What is missing?
-* What happens when we restarts?
-* We need a DB and a persistence framework to talk to the DB.
-* Add H2 (H2 offers both in memory DB and disk). Good for development and testing, should not be used in production.
+* We need a DB and a persistence framework to talk to the DB
+* H2 offers both in memory DB and disk
 * Update the following lines of code in "application.config" file
 ````
 db.default.driver=org.h2.Driver
@@ -17,7 +15,9 @@ db.default.jndiName=DefaultDS
 * Restart Play app
 * Make a request and look at the logs
 * Add JPA dependencies to `build.sbt` file (this will download the necessary JPA dependencies)    
-`libraryDependencies ++= Seq(   		javaJpa, 		 "org.hibernate" % "hibernate-entitymanager" % "5.1.0.Final")`
+````
+libraryDependencies ++= Seq(   		javaJpa, 		 "org.hibernate" % "hibernate-entitymanager" % "5.1.0.Final")
+````
 * Configure JPA persistence store
 * Add a `persistence.xml` in conf/META-INF
 ````
