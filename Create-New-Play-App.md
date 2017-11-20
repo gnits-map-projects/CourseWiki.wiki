@@ -56,7 +56,7 @@ Configure your module to hide file your do not need to see or edit.
 ### Understand Play Project structure
 
 Visit the play homepage
-https://www.playframework.com/documentation/2.5.x/Anatomy
+https://www.playframework.com/documentation/2.6.x/Anatomy
 ￼
 ### Compile, Test and Run
 
