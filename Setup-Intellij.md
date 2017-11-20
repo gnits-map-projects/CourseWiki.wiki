@@ -1,8 +1,9 @@
-We will be using IntelliJ as IDE during the course.
+We will be using IntelliJ as IDE during the course.     
+(There are other options like Eclipse and JetBeans)
 
-## Installation
+### Installation
 
-Follow the instructions in the Tools Installation Wiki
+Follow the instructions in the [tools installation](https://github.com/gnits-map-projects/CourseWiki/wiki/Installing-Tools) Wiki
 
 ### Install Scala plugin
 
