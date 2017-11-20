@@ -130,7 +130,7 @@ You often want to log message to see what is happening. Both during development 
 * Log hierarchy - a child logger will inherit the parent loggers level unless explicitly set
 * A root logger is always provided
 * Loggers are configured in `logback.xml`
-* Play provides a default logger
+* Play provides a default logger (name=Application)
 * Add a log statement to hello world     
 ````
 Logger.debug("logging test")
