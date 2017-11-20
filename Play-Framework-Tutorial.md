@@ -170,14 +170,13 @@ A model object model/contains the data of an application, provides access to tha
 
 We will need two models - `Book.java` and `Author.java`
 
-* Book
-   * id
-   * title
-   * authors (wait with this)
-* Author
-   * id
-   * firstName
-   * lastName
+````
+class Book {
+   Integer id;
+   String title;
+   List<Author> authors; (wait with this)
+}
+````
 
 Implement the Book model as a standard [Java Bean](https://www.javatpoint.com/java-bean)    
 
@@ -207,23 +206,28 @@ A controller object acts as a coordinator or as an intermediary between view obj
 
 We will need two controllers - `BookController.java` and `AuthorController.java`
 
-Each controller will have multiple methods, one for each of the actions the client need (CRUD)
+Each controller will have multiple methods, one for each of the actions the client need
 
 ````
 class BooksController: Controller {
-
-Result createBook()
-Result getBookById(Long id)
-Result updateBookWithId(Long id)
-Result deleteBookWithId(Long id)
-Result getAllBooks()
-
+   Result createBook();                 // Create
+   Result getBookById(Long id);         // Read
+   Result updateBookWithId(Long id);    // Update
+   Result deleteBookWithId(Long id);    // Delete
+   Result getAllBooks();
 }
 ````
-* Check parameters, return bad request
-* Implement and return mock data (use List of books instance variable)
+
+CRUD Controller = a controller that implements Create, Read, Update and Delete
+
+Implement the `BookController.java`:
+* Check parameters, return bad request if mandatory parameter are missing
+* Return http 200 (`ok()`) for now if the request is successful.
 
 #### Views
+
+
+
 * Will return JSON
 * No need to implement any web pages (yet)
 * What Views do we need
