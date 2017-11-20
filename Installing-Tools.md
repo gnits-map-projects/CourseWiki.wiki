@@ -37,7 +37,8 @@ Drag the app from your Downloads folder to your Applications folder
 
 ### MySQL
 
-Free SQL implementation    
+Free SQL implementation
+
 https://dev.mysql.com/downloads/mysql/ (download the DMG file)
 
 Install the file and follow the instructions **NOTE! Write down the random root password shown**
@@ -50,17 +51,18 @@ https://www.sequelpro.com
 
 Drag the app from your Downloads folder to your Applications folder
 
-### Intellij
+### IntelliJ
 
 Download and install the free community edition.
-Update to the latest version if needed.    
+Update to the latest version if needed.
+
 https://www.jetbrains.com/idea/
 
 Drag the app from your Downloads folder to your Applications folder
 
 ## Play Framework
 
-Play Framework gets downloaded on-demand as a dependency when you build and run you Play backend application (it is not an application as such)
+Play Framework gets downloaded on-demand as a dependency when you build and run your Play backend application (it is not an application as such)
 
 Page below described different ways of getting Play Framework on you computer 
 https://www.playframework.com/download
