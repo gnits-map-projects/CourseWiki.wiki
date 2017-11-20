@@ -32,7 +32,7 @@ GET /helloWorld                     controllers.HelloWorldController.helloWorld(
 * Make sure your application is running
 * Open `http://localhost:9000/helloWord` in Safari or Postman
 
-***NOTE! Make sure you import the correct classes from the correct package. Do not import classes from the `.api.` package, these are Scala packages*
+*NOTE! Make sure you import the correct classes from the correct package. Do not import classes from the `.api.` package, these are Scala packages*
 
 ### Understanding HTTP results
 
