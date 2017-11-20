@@ -1,6 +1,6 @@
 This wiki will give a basic introduction to Play Framework
 
-### Prerequisites 
+## Prerequisites 
 
 **Install tools**
 
@@ -17,7 +17,7 @@ Create an empty [starter project](https://github.com/gnits-map-projects/CourseWi
 Remove all example files in the "apps.controller" folder     
 (you can also keep them, does not matter)
 
-### Create HelloWorld Controller
+## Create HelloWorld Controller
 
 Lets start by creating a HelloWorld controller:
 * Create `HelloWorldController.java` in controllers package
@@ -48,7 +48,7 @@ A REST API should always return the correct HTTP response code.
 
 Change the code and return 500 (Internal server error). Try in browser. Try in Postman
 
-### Passing parameters in the request
+## Passing parameters in the request
 
 Client need to pass parameters to your method. There are three main ways of doing that:
 * In path `http://someserver.com/path/param/`
@@ -122,7 +122,7 @@ POST /greetings                      controllers.HelloWorldController.helloWithF
 * Add a Json body and try again
 * There are better ways to parse and bind Json in the code
 
-### Logging
+## Logging
 
 You often want to log message to see what is happening. Both during development and production
 
@@ -140,7 +140,6 @@ Logger.debug("logging test")
 * Test
 * Change the code `Logger.error("logging test")`
 
-
 It is considered good practice to provide your custom logger for each class
 * Declare static logger in `HelloWorldController.java`    
 ````
@@ -157,7 +156,7 @@ LOGGER.debug("My custom logger")
 <logger name="controllers" level="DEBUG" />
 ````
 
-### Library service example
+## Library service example
 		
 #### Defined our model objects
 * Book
