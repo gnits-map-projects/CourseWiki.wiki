@@ -19,6 +19,8 @@ Remove all example files in the "apps.controller" folder
 
 ## Create HelloWorld Controller
 
+Additional details and examples can be found in the [Play Framework documentation](https://www.playframework.com/documentation/2.6.x/JavaHome).
+
 Lets start by creating a HelloWorld controller:
 * Create `HelloWorldController.java` in controllers package
 * Extend `Controller` class
@@ -193,7 +195,7 @@ It is a good practice to write unit tests for each of the methods of you class
 
 Implement unit tests for `createAuthor` as an exercise.
 
-I strongly encourage you to implement unit test in your projects.
+I strongly encourage you to implement unit tests in your projects.
 
 Other types of test:
 * Unit tests
@@ -245,7 +247,7 @@ What views do we need and what will they contain?:
 * Delete book by id - return the Id (or complete model) of the deleted book
 * Get all books - A list of models as Json
 
-Update all actions in `BookController.java` to return to correct the view:
+Update all actions in `BookController.java` to return the correct Json view:
 * Convert model to Json
 
 Update the Author controller as an exercise.
