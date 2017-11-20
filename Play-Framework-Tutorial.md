@@ -53,25 +53,37 @@ Change the code and return 500 (Internal server error). Try in browser. Try in P
 Client need to pass parameters to your method. There are three main ways of doing that:
 * In path `http://someserver.com/path/param/`
 * As query parameters `http://someserver.com/path?param=value`
-* In Body `http://someserver.com/path
+* In Body `http://someserver.com/path`
 
-#### Path parameters 
+#### Using Path Parameters 
+
+Lets send the name of the caller as a Path Parameter.
+
 * hello/mattias
 * Add new method `helloMattias()`
 * Add route    
-`GET /hello                          controllers.HelloWorldController.heloMattias()`    
+````
+GET /hello                          controllers.HelloWorldController.heloMattias()
+````
 Notice the spelling error? Try in browser
 * Fix route    
-`GET /hello                          controllers.HelloWorldController.helloMattias()`
+````
+GET /hello                          controllers.HelloWorldController.helloMattias()
+````
 * Try again
 * Want to take a paramter? e.g. hello/{name}
 * Add new method "hello(String: name)"
 * Add route     
-`GET /hello/:name       controllers.HelloWorldController.hello(name: String)`   
+````
+GET /hello/:name       controllers.HelloWorldController.hello(name: String)
+````   
 
 Priority matching:    
-`GET /hello/mattias`         
-`GET /hello/:name`     
+````
+GET /hello/mattias
+GET /hello/:name
+````
+
 What would happen is we changed order?
 
 #### Query Parameters
