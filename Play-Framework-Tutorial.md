@@ -1,29 +1,34 @@
 This wiki will give a basic introduction to Play Framework
 
-### Install tools
+### Prerequisites 
+
+**Install tools**
 
 Follow the instruction on [tools installation](https://github.com/gnits-map-projects/CourseWiki/wiki/Installing-Tools) wiki
 
 Configure [IntelliJ](https://github.com/gnits-map-projects/CourseWiki/wiki/IntelliJ-Configuration)
 
-### Create a Starter project
+**Create a Starter project**
 
 Create an empty [starter project](https://github.com/gnits-map-projects/CourseWiki/wiki/Create-New-Play-App) to use as basis for the tutorial
 
-### Remove example files
+**Remove example files**
 
 Remove all example files in the `apps.controller` folder     
 (you can also keep them, does not matter)
 
 ### HelloWorld Controller
 
-Lets start be creating a HelloWorld controller:
-
+Lets start by creating a HelloWorld controller:
 * Create `HelloWorldController.java` in controllers package
-* Extend `Controller`
-* Create `helloWorld()` method. How do we get there?
+* Extend `Controller` class
+* Create `helloWorld()` method
+
+How do we reach this method from our web browser?:
 * Add route to "config/routes" file      
-`GET /helloWorld                     controllers.HelloWorldController.helloWorld()`
+````
+GET /helloWorld                     controllers.HelloWorldController.helloWorld()
+````
 * Make sure your application is running
 * Open `http://localhost:9000/helloWord` in Safari or Postman
 
