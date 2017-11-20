@@ -34,7 +34,7 @@ GET /helloWorld                     controllers.HelloWorldController.helloWorld(
 
 *NOTE! Make sure you import the correct classes from the correct package. Do not import classes from the `.api.` package, these are Scala packages*
 
-### Understanding HTTP results
+## Understanding HTTP results
 
 [List of response codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
 
