@@ -14,10 +14,10 @@ Create an empty [starter project](https://github.com/gnits-map-projects/CourseWi
 
 **Remove example files**
 
-Remove all example files in the `apps.controller` folder     
+Remove all example files in the "apps.controller" folder     
 (you can also keep them, does not matter)
 
-### HelloWorld Controller
+### Create HelloWorld Controller
 
 Lets start by creating a HelloWorld controller:
 * Create `HelloWorldController.java` in controllers package
@@ -34,20 +34,26 @@ GET /helloWorld                     controllers.HelloWorldController.helloWorld(
 
 ***NOTE! Make sure you import the correct classes from the correct package. Do not import classes from the `.api.` package, these are Scala packages*
 
-### Exploring and understanding Results
-* REST API should always return the correct HTTP response code
+### Understanding HTTP results
+
+[List of response codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
+
+A REST API should always return the correct HTTP response code.
 * 200 OK `ok()`
 * 201 Created `created()`
 * 204 No content `noContent()`
 * 404 Not found `notFound()`
 * 400 Bad request `badRequest()`
-* 500 Internal server error
-* Change the code and return 500 (Internal server error). Try in browser. Try in Postman
+* 500 Internal server error `internalServerError()`
 
-### Passing parameters
-* In path
-* As query parameters
-* In Body
+Change the code and return 500 (Internal server error). Try in browser. Try in Postman
+
+### Passing parameters in the request
+
+Client need to pass parameters to your method. There are three main ways of doing that:
+* In path `http://someserver.com/path/param/`
+* As query parameters `http://someserver.com/path?param=value`
+* In Body `http://someserver.com/path
 
 #### Path parameters 
 * hello/mattias
