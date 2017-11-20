@@ -5,7 +5,7 @@ This wiki described how to create, compile and run your Play app from:
 * The command line (in Terminal app)
 * Inside IntelliJ
 
-### Run project from Command Line
+### Using Command Line
 
 1. Either clone and directly download the the template project from the link above
 2. Copy the downloaded folder from the Downloads folder to your work directly
@@ -25,7 +25,7 @@ chmod a+x ./sbt-dist/bin/sbt
 This will take a very long time the first time while downloading all dependencies (unto 30-60 minutes)       
 8. Open Safari web browser and type `http://localhost:9000`
 
-### Run project in IntelliJ
+### Using IntelliJ
 
 1. Either clone and directly download the the template project from the link above
 2. Open IntelliJ
