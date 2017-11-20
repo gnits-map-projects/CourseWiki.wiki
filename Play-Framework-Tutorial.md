@@ -111,7 +111,7 @@ GET /hellos/:name                   controllers.HelloWorldController.hellos(name
 
 #### Pass body parameter 
 
-Lets send the full name of the caller as a Json body - `/greetings`
+Lets send the full name (first and last name) of the caller as a Json body - `/greetings`
 
 * New method "helloWithFullName()" that accepts a Json body
 * Add route    
@@ -157,8 +157,19 @@ LOGGER.debug("My custom logger")
 ````
 
 ## Library service example
+
+Lets implement a bigger example that uses all the parts we used so far.
+
+The example will be a library service:
+* Books
+* Authors
 		
-#### Defined our model objects
+#### Model object
+
+A model object model/contains the data of an application, provides access to that data, and implements logic to manipulate the data. Model objects play one of the three roles defined by the Model-View-Controller (MVC) design pattern.
+
+We will need two models - `Book.java` and `Author.java`
+
 * Book
    * id
    * title
@@ -168,21 +179,49 @@ LOGGER.debug("My custom logger")
    * firstName
    * lastName
 
-Implement models
+Implement the Book model as a standard [Java Bean](https://www.javatpoint.com/java-bean)    
 
-#### Unit test models 
-* Why do we do unit tests?
-* createAuthor test
-* createBook test
-* Run `activator test` in Terminal to run init tests
+Implement the Author model as an exercise
+
+#### Unit Tests 
+
+It is a good practice to write unit tests for each of the methods of you class
+
+* Why do we write unit tests?
+* `createBook` test
+* Run `./sbt test` in Terminal or inside IntelliJ
 * Show what happen if a test fails
 
-I want you to try to implement unit test in your project
+Implement unit tests for `createAuthor` as an exercise
 
-Other types of test
+I strongly encourage you to implement unit test in your projects.
+
+Other types of test:
 * Unit tests
 * Integration test
 * Application / UI tests
+
+#### Controllers
+
+A controller object acts as a coordinator or as an intermediary between view objects and model objects. A controller interprets user actions and intentions and interacts with the models and views to carry out the action.
+
+We will need two controllers - `BookController.java` and `AuthorController.java`
+
+Each controller will have multiple methods, one for each of the actions the client need (CRUD)
+
+````
+class BooksController: Controller {
+
+Result createBook()
+Result getBookById(Long id)
+Result updateBookWithId(Long id)
+Result deleteBookWithId(Long id)
+Result getAllBooks()
+
+}
+````
+* Check parameters, return bad request
+* Implement and return mock data (use List of books instance variable)
 
 #### Views
 * Will return JSON
@@ -193,17 +232,6 @@ Other types of test
    * Create book
    * Update book by id
    * Delete book by id
-
-#### Controllers
-
-* `BooksController.java`
-   * `getAllBook()`
-   * `getBookById(Long id)`
-   * `createBook()`
-   * `updateBookWithId(Long id)`
-   * `deleteBookWithId(Long id)`
-* Check parameters, return bad request
-* Implement and return mock data (use List of books instance variable)
 
 #### Body Parsers
 * We have code duplication
