@@ -1,5 +1,6 @@
-You will need to install the following tools on your iMac for this course.    
-You can also install them on your provide laptop/PC if you want to work from outside the MacLab. Please note that the instruction might be slightly different for Windows environment.
+You will need to install the following tools on your iMac for this course.
+
+You can also install them on your private laptop/PC if you want to work from outside the MacLab. But please note that the instruction might be slightly different for Windows.
 
 ### Tools 
 
