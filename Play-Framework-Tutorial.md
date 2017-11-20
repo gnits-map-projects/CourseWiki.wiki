@@ -180,7 +180,7 @@ class Book {
 
 Implement the Book model as a standard [Java Bean](https://www.javatpoint.com/java-bean)    
 
-Implement the Author model as an exercise
+Implement the Author model as an exercise.
 
 #### Unit Tests 
 
@@ -191,7 +191,7 @@ It is a good practice to write unit tests for each of the methods of you class
 * Run `./sbt test` in Terminal or inside IntelliJ
 * Show what happen if a test fails
 
-Implement unit tests for `createAuthor` as an exercise
+Implement unit tests for `createAuthor` as an exercise.
 
 I strongly encourage you to implement unit test in your projects.
 
@@ -224,28 +224,46 @@ Implement the `BookController.java`:
 * Check parameters, return bad request if mandatory parameter are missing
 * Return http 200 (`ok()`) for now if the request is successful.
 
+Implement the Author controller as an exercise.
+
 #### Views
 
+A view object is an object that the application return and the user/client can see/use. Can be of different types depending on the application. 
+* HTML / CSS
+* XML
+* Binary format (protobuf)
+* etc
 
+Please note that the view is not necessarily something that is shown on the screen, it can also be something that is consumed by a client.
 
-* Will return JSON
-* No need to implement any web pages (yet)
-* What Views do we need
-   * Get all books
-   * Get book by id
-   * Create book
-   * Update book by id
-   * Delete book by id
+We will return Json that will be consumed by the Java script client. Java script client will use the Json to render a view in HTML for the user.
+
+What views do we need and what will they contain?:
+* Create book - return the Id (or complete model) of the newly created book
+* Get book by id - return the model as Json for the requested book
+* Update book by id - return the Id (or complete model) of the updated book
+* Delete book by id - return the Id (or complete model) of the deleted book
+* Get all books - A list of models as Json
+
+Update all actions in `BookController.java` to return to correct the view:
+* Convert model to Json
+
+Update the Author controller as an exercise.
 
 #### Body Parsers
-* We have code duplication
-* Update `createBook()` and `updateBookWithId(Long id)` to use body parser
-* Body parsers give you the change to parse the body into an object before your action is called
-* Implement `BookBodyParser.java` class, extends `BodyParser<Book>`
-	
-### Integration test 
-TBD
 
+Identifying and eliminating code duplication is a very important task for every developers. Why?
+
+We have code duplication in methods `createBook()` and `updateBookWithId(Long id)`. How can we avoid that?
+1. Refactor the duplicate code to a common method
+2. Use Plays body parsers. Body parsers give you the change to parse the body into an object before your action is called
+
+Update Book controller and move the duplicate code to a common method. Test
+
+If time permits, update the code to use [Plays body parser](https://www.playframework.com/documentation/2.6.x/JavaBodyParsers). Implement `BookBodyParser.java` class, extends `BodyParser<Book>`
+
+Update the Author controller as an exercise.
+	
 ### Databases
 
 * What is missing?
