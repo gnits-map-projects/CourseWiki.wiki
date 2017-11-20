@@ -55,11 +55,10 @@ Client need to pass parameters to your method. There are three main ways of doin
 * As query parameters `http://someserver.com/path?param=value`
 * In Body `http://someserver.com/path`
 
-#### Using Path Parameters 
+#### Path Parameters 
 
-Lets send the name of the caller as a Path Parameter.
+Lets send the name of the caller as a path parameter - `hello/mattias`
 
-* hello/mattias
 * Add new method `helloMattias()`
 * Add route    
 ````
@@ -71,8 +70,8 @@ Notice the spelling error? Try in browser
 GET /hello                          controllers.HelloWorldController.helloMattias()
 ````
 * Try again
-* Want to take a paramter? e.g. hello/{name}
-* Add new method "hello(String: name)"
+* Want to take a dynamic value? e.g. hello/{name}
+* Add new method `hello(String: name)`
 * Add route     
 ````
 GET /hello/:name       controllers.HelloWorldController.hello(name: String)
@@ -87,52 +86,76 @@ GET /hello/:name
 What would happen is we changed order?
 
 #### Query Parameters
-* Support new request  `/hellos/mattias?count=2`
+
+Lets send the name of the caller as a path parameter - `/hellos/mattias?count=2`
+
 * Add method `hellos(String name, count: Integer)`
 * Use a string buffer to print the welcome message multiple times
 * Add route     
-`GET /hellos/:name                   controllers.HelloWorldController.hellos(name: String, count: Integer)`
+````
+GET /hellos/:name                   controllers.HelloWorldController.hellos(name: String, count: Integer)
+````
 * Test
-* Test and do not send a count. 
-* What happens?
-* Make it optional    
-`GET /hellos/:name                   controllers.HelloWorldController.hellos(name: String, count: Integer ?= null)`
+* What happens if the client does not send a count?
+* Making a parameter optional 
+````
+GET /hellos/:name                   controllers.HelloWorldController.hellos(name: String, count: Integer ?= null)
+````
 * What happened now?
 * How can we handle it inside the code? Implement
-* Provide default value    
-`GET /hellos/:name                   controllers.HelloWorldController.hellos(name: String, count: Integer ?= 2) `
+* Providing default value    
+````
+GET /hellos/:name                   controllers.HelloWorldController.hellos(name: String, count: Integer ?= 2) `
+````
+* Test and fix the code
 
 #### Pass body parameter 
-* New method "helloWithFullName()" that accepts a JSON body
+
+Lets send the full name of the caller as a Json body - `/greetings`
+
+* New method "helloWithFullName()" that accepts a Json body
 * Add route    
-`POST /greetings                      controllers.HelloWorldController.helloWithFullName()`
+````
+POST /greetings                      controllers.HelloWorldController.helloWithFullName()
+````
 * Test. What happened?
 * Add a Json body and try again
-* There are better ways to do bindings
+* There are better ways to parse and bind Json in the code
 
 ### Logging
-* You often what to log message to see what is happening. Both during development and especially production
-* Log levels debug, info, warn, error
-* Log hierarchy. A child logger will inherit the parent loggers level unless explicitly set
+
+You often want to log message to see what is happening. Both during development and production
+
+* Log levels - debug, info, warn, error
+* Log hierarchy - a child logger will inherit the parent loggers level unless explicitly set
 * A root logger is always provided
-* Loggers are configures in logback.xml
+* Loggers are configured in `logback.xml`
 * Play provides a default logger
 * Add a log statement to hello world     
-`Logger.debug("logging test")`
+````
+Logger.debug("logging test")
+````
 * Test
-* Change the log level to INFO in logback.xml
+* Change the log level to INFO in `logback.xml`
 * Test
 * Change the code `Logger.error("logging test")`
-* Provide your custom logger for each class
+
+
+It is considered good practice to provide your custom logger for each class
 * Declare static logger in `HelloWorldController.java`    
-`private final static Logger.ALogger LOGGER = Logger.of(HelloWorldController.class);`    
-`LOGGER.debug("My custom logger")`
+````
+private final static Logger.ALogger LOGGER = Logger.of(HelloWorldController.class);
+...
+LOGGER.debug("My custom logger")
+````
 * Why is not the log showing?
 * root logger level = warning, inherited by this logger
 * Change to error log
 * Test
 * Set the log level for all controllers to DEBUG in logback.xml     
-`<logger name="controllers" level="DEBUG" />`
+````
+<logger name="controllers" level="DEBUG" />
+````
 
 ### Library service example
 		
