@@ -7,7 +7,11 @@ https://examples.javacodegeeks.com/enterprise-java/jpa/jpa-relationship-annotati
 
 #### Entities
 
-SQL store data in tables and columns and uses table relations to model relationships while our code is based on objects and fields. Entities maps your object models into DB tables and your fields to columns in that table (sometimes called ORM - Object Relation Mapping)
+SQL store data in tables and columns and uses table relations to model relationships while our code is based on objects and fields. Entities maps your objects into DB tables and your fields to columns (ORM - Object Relation Mapping)
+
+JPA offers two way of specifying the mapping:
+* Java annotation (preferred)
+* XML config file
 
 Add `@Entity` to Book class to map the model to a table (class can not be final?).    
 Annotate fields that should be persisted.    
