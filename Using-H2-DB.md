@@ -96,8 +96,8 @@ class BookController: Controller {
 }
 ````
 
-What is Dependency injection?
--Instead of explicitly creating your dependencies a framework with create, manage and "inject" your dependences when you ned them
+What is Dependency injection?    
+-Instead of explicitly creating your dependencies a framework with create, manage and "inject" your dependences when you ned them    
 https://www.javaworld.com/article/2071914/excellent-explanation-of-dependency-injection--inversion-of-control-.html
 
 #### Create queries
