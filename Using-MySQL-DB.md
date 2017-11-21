@@ -66,8 +66,8 @@ libraryDependencies ++= Seq(
   "mysql" % "mysql-connector-java" % "5.1.36"
 )
 ````
-11. Compile your app `XXXXX`
-12. Start your app `YYYYY`
+11. Compile your app `./sbt compile`
+12. Start your app `./sbt run`
 13. Look in the logs for any errors
 14. Make any request to your app
 15. Look in Sequel Pro and you `library` DB, you should see two new tables (Books and hibernate_sequence)
