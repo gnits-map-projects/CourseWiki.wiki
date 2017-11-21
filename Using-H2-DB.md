@@ -178,24 +178,67 @@ class BookDao {
 * Move all DB calls to this class
 * Inject BookDao into your BookController 
 
-You controllers now have no knowledge of databases or what framework is being used. The BookDoa can be reused and injected into other controllers that needs to work with books. Not more code duplication.
+You controllers now have no knowledge of databases or what framework is being used. The BookDoa can be reused and injected into other controllers that needs to work with books.
 
-Implement `Dao` Interface
+Implement a AuthorDoa as an exercise.
+
+#### Implement Interface
+
+* Implement a `Dao` Interface
 * Since we do not know the type we need to use generics
+
+````
+public interface CrudDao<K, E> {
+    void persist(E entity);
+
+    E update(E entity);
+
+    void deleteById(K id);
+
+    E findById(K id);
+}
+````
 * Let `BookDao` class implement the `Dao` interface
+````
+class BookDao implements CrudDao<Integer, Book> {
+   ...
+}
+````
+* We can now use the interface in the controller and can change the implementation without updating any controller code
 
-Provide default interface implementation of the `Dao` interface
-* Remove the code from `BookDao` class
-* Implement `AuthorDao` class with just a few lines of code
+Update AuthorDao as an exercise.
 
-Change the H2 database to store on file
-* `default.url = "jdbc:h2:~/h2_test"`	
-* `<property name="javax.persistence.schema-generation.database.action" value="create"/>`
+#### Default interface implementation 
 
-How how we connect to a MySQL server
-1) Install MySQL on computer
-2) Start
-3) Create data and schema (user and password)
-4) Change or DB config in our Play app
-5) Add db driver dependency
-6) Connect from application
+We can reduce the code duplication event more by providing default implementations for the interface methods.
+````
+public interface CrudDao<K, E> {
+
+    EntityManager getEm();
+    Class<E> getEntityClass();
+
+    @Transactional
+    default void persist(E entity) {
+        getEm().persist(entity);
+    }
+   ...
+}
+````
+* Complete the implementation of CrudDao
+* Remove the redundant code from BookDao
+
+Update AuthorDao as an exercise.
+
+## Storing data on file
+
+So far we have been storing the data on memory. Each time we start our backend all entities will be lost.
+
+Change the H2 database to store on file:
+* Update `application.config`
+````
+default.url = "jdbc:h2:~/h2_test"
+````
+* Update `persistence.xml`
+````
+<property name="javax.persistence.schema-generation.database.action" value="create"/>
+````
