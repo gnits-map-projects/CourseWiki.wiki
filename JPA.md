@@ -85,10 +85,12 @@ Result createBook() {
 ````
 
 Migrate remaining methods to use the DB.         
+````
+Result getBookById(Integer id) { ... }
+Result updateBookById(Integer id) { ... }
+Result deleteBookById(Integer id) { ... }
+````
 Remember to annotate with `@Transactional`
-* `getBookById(Integer id)`
-* `updateBookById(Integer id)`
-* `deleteBookById(Integer id)`
 
 Update the Author controller as an exercise.
 
@@ -126,6 +128,7 @@ class BookDao {
    List<Book> findAll() { ... }
 }
 ````
+* Remember to annotate with `@Transactional`
 * Inject EntityManager into BookDoa
 * Move all DB calls to this class
 * Inject BookDao into your BookController 
