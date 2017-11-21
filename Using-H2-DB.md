@@ -55,9 +55,10 @@ https://examples.javacodegeeks.com/enterprise-java/jpa/jpa-relationship-annotati
 
 #### Entities
 
-* Maps your object models into DB tables and your fields to columns in that table
-* Add `@Entity` to Book class to map the model to a table (class can not be final?)
-* Annotate fields that should be persisted
+Maps your object models into DB tables and your fields to columns in that table.
+
+Add `@Entity` to Book class to map the model to a table (class can not be final?).    
+Annotate fields that should be persisted.    
 
 ````
 @Entity
@@ -80,10 +81,9 @@ Annotate Author model as an exercise.
 
 #### Create an EntityManager
 
-* EntityManager is responsible for saving, fetching, updating and searching for Entities in the DB
-* Think of it as the entry point to your DB
-* Inject EntityManager in `BookController.java` and store as instance variable.
+EntityManager is responsible for saving, fetching, updating and searching for Entities in the DB. Think of it as the entry point to your DB.
 
+Inject EntityManager in `BookController.java` and store as instance variable.
 ````
 class BookController: Controller {
    private JPAApi jpaApi;
@@ -97,13 +97,12 @@ class BookController: Controller {
 ````
 
 What is Dependency injection?    
--Instead of explicitly creating your dependencies a framework with create, manage and "inject" your dependences when you ned them    
-https://www.javaworld.com/article/2071914/excellent-explanation-of-dependency-injection--inversion-of-control-.html
+* Instead of explicitly creating your dependencies a framework with create, manage and "inject" your dependences when you ned them    
+* https://www.javaworld.com/article/2071914/excellent-explanation-of-dependency-injection--inversion-of-control-.html
 
 #### Create queries
 
-* Use EntityManager to query for all books
-
+Use EntityManager to query for all books
 ````
 @Transactional
 Result getAllBooks() {
@@ -114,8 +113,8 @@ Result getAllBooks() {
 }
 ```` 
 
-* Need to generate DB schema (table, columns etc) before we can interact with the DB
-* Auto create schema from annotations (we can also create the schema manually using SQL)     
+* Need to generate DB schema (table, columns etc) before we can interact with the DB.    
+* Auto create schema from annotations (we can also create the schema manually using SQL).       
 ````
 <property name="javax.persistence.schema-generation.database.action" value="drop-and-create"/>
 ````
@@ -123,7 +122,7 @@ Result getAllBooks() {
 
 #### Save Entities
 
-* Update `createBook()` method to use the DB 
+Update `createBook()` method to use the DB 
 ````
 @Transactional
 Result createBook() {
@@ -133,36 +132,53 @@ Result createBook() {
 }
 ````
 
-* Migrate remaining methods to use the DB
-* Remember to annotate with `@Transactional`
-    * `getBookById(Integer id)`
-    * `updateBookById(Integer id)`
-    * `deleteBookById(Integer id)`
+Migrate remaining methods to use the DB.         
+Remember to annotate with `@Transactional`
+* `getBookById(Integer id)`
+* `updateBookById(Integer id)`
+* `deleteBookById(Integer id)`
+
+Update the Author controller as an exercise.
 
 #### Unit tests with Entities
 TBD
 
-### Data Abstraction Layer
+## Data Abstraction Layer
 
 The code above has problems
-* Fat controllers
+* Fat controllers (all logic is in the controller)
 * Persistence framework exposed to controllers - hard to change to other framework in the future
+* Difficult to unit tests
+* Reusing code is not possible
 * Eventually it will become spaghetti code
 * We need some kind of abstraction/layer
 
 Common frameworks
 * Repository
-* Data Access Objects (Dao)
+* Data Access Objects (DAO)
 * ActiveRecord
 
-Our first Dao
+#### Implement a Book DAO
 * Create `dao` package 
-* Implement `BookDao.java`
-    * `persist(Book book)`
-    * `deleteBook(Long id)`
-    * `findById(Long id)`
-    * `update(Book book)`
-    * `findAll()`
+* Implement `BookDao.java` with the following methods
+````
+class BookDao {
+   Book persist(Book book) { ... }
+
+   Book deleteBook(Long id) { ... }
+
+   Book findById(Long id) { ... }
+
+   Book update(Book book) { ... }
+
+   List<Book> findAll() { ... }
+}
+````
+* Inject EntityManager into BookDoa
+* Move all DB calls to this class
+* Inject BookDao into your BookController 
+
+You controllers now have no knowledge of databases or what framework is being used. The BookDoa can be reused and injected into other controllers that needs to work with books. Not more code duplication.
 
 Implement `Dao` Interface
 * Since we do not know the type we need to use generics
