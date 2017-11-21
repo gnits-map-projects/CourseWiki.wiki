@@ -1,5 +1,3 @@
-## JPA
-
 JPA is one of the most common persistent frameworks in Java.    
 JPA uses `Entities` and `EntityManager` to store and manage your object models.
 
@@ -107,7 +105,7 @@ The code above has problems
 * Eventually it will become spaghetti code
 * We need some kind of abstraction/layer
 
-Common frameworks
+Common design patterns
 * Repository
 * Data Access Objects (DAO)
 * ActiveRecord
