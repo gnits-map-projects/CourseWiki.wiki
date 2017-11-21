@@ -8,8 +8,7 @@ More details and examples can be found in [Play Framework](https://www.playframe
 
 ## Configure H2 DB
 
-H2 DB is easy to setup (with few dependencies) and good for development and testing. It should not be used in production.    
-H2 DB offers both in memory DB and disk
+H2 DB is easy to setup (with few dependencies) and good for development and testing. It should not be used in production. H2 DB offers both in memory DB and disk
 
 1. Update the following lines of code in `application.config` file
 ````
@@ -73,41 +72,69 @@ class Book {
    @Transient 
    List<Author> authors; (wait with this) // @Transient fields will be ignored
 }
+````
 
 Your object models are now ready to be persisted.
 
 Annotate Author model as an exercise.
 
-#### EntityManager
+#### Create an EntityManager
 
 * EntityManager is responsible for saving, fetching, updating and searching for Entities in the DB
 * Think of it as the entry point to your DB
+* Inject EntityManager in `BookController.java` and store as instance variable.
 
-* Inject `EntityManager` in `BookController.java` and store as instance variable.
 ````
-...
-private JPAApi jpaApi;
+class BookController: Controller {
+   private JPAApi jpaApi;
 
-@Inject
-public BookController(JPAApi jpaApi) {
-   this.jpaApi = jpaApi;
+   @Inject
+   public BookController(JPAApi jpaApi) {
+      this.jpaApi = jpaApi;
+   }
+
 }
-...
 ````
-* What is Dependency injection?
-* Query for all books in getAllBooks()
+
+What is Dependency injection?
+-Instead of explicitly creating your dependencies a framework with create, manage and "inject" your dependences when you ned them
+https://www.javaworld.com/article/2071914/excellent-explanation-of-dependency-injection--inversion-of-control-.html
+
+#### Create queries
+
+* Use EntityManager to query for all books
+
 ````
-TypedQuery<Book> query = jpaApi.em().createQuery("SELECT b FROM Book b");
-List<Book> books = query.getResultList();
+@Transactional
+Result getAllBooks() {
+   ...
+   TypedQuery<Book> query = jpaApi.em().createQuery("SELECT b FROM Book b");
+   List<Book> books = query.getResultList();
+   ...
+}
 ```` 
-* Must annotate with `@Transactional`
-* Need to generate DB schema (table, columns etc)
+
+* Need to generate DB schema (table, columns etc) before we can interact with the DB
 * Auto create schema from annotations (we can also create the schema manually using SQL)     
-`<property name="javax.persistence.schema-generation.database.action" value="drop-and-create"/>`
-* Update createBook() method to use the DB - `jspApi.persist(book);`
-* Must annotate with `@Transactional`
-* Test	
-* Migrate remaining methods
+````
+<property name="javax.persistence.schema-generation.database.action" value="drop-and-create"/>
+````
+* Methods interacting with the DB must be annotate with `@Transactional` or an exception will be thrown (try it out)
+
+#### Save Entities
+
+* Update `createBook()` method to use the DB 
+````
+@Transactional
+Result createBook() {
+   ...
+   jspApi.persist(book);
+   ...
+}
+````
+
+* Migrate remaining methods to use the DB
+* Remember to annotate with `@Transactional`
     * `getBookById(Integer id)`
     * `updateBookById(Integer id)`
     * `deleteBookById(Integer id)`
