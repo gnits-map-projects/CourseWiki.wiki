@@ -6,6 +6,7 @@ You can also install them on your private laptop/PC if you want to work from out
 
 * Java 8 
 * Git
+* Sourcetree
 * Postman
 * MySQL
 * Sequel Pro
@@ -25,6 +26,12 @@ Git is needed for source control
 run `git --version` in Terminal app check the current version
 
 https://git-scm.com/downloads
+
+### Sourcetree
+
+Free Git UI
+
+https://www.sourcetreeapp.com
 
 ### Postman
 
