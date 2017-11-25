@@ -1,8 +1,10 @@
-This wiki contain the course schedule and any last minute changes.
 
-## Last minut changes
+***
 
-Not yet
+I will post any last minute changes here
+
+***
+
 
 ## Training 
 
