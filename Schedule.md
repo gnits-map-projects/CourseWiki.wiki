@@ -8,16 +8,13 @@ I will post any last minute changes here
 
 ## Training 
 
-**w49**
-
-8-Dec 10-14: Course introduction, Go over programming test, Setting up iMac environment    
-9-Dec 10-14: Git Intro, Introduction to Rest API
-
 **w50**
 
-12-Dec 10-15: Java/Play framework    
+11-Dec 10-14: Course introduction, Go over programming test, Setting up iMac environment    
+12-Dec 10-14: Git Intro, Introduction to Rest API
 13-Dec 10-15: Java/Play framework    
-16-Dec 10-13: Java/Play framework    
+14-Dec 10-15?: Java/Play framework    
+16-Dec 10-13?: Java/Play framework    
 
 **w51**
 
