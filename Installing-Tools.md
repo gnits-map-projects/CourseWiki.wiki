@@ -13,7 +13,8 @@ You can also install them on your private laptop/PC if you want to work from out
 * IntelliJ*
 * Play Framework
 
-Tools marked with * will be needed during the first training sessions. Please install these first.
+Tools marked with * will be needed during the first training sessions. Please install these first.    
+Some tools might already be installed on your iMac, please update to the latest version.
 
 ### Java 8
 
