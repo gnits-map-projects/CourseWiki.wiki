@@ -4,14 +4,16 @@ You can also install them on your private laptop/PC if you want to work from out
 
 ### Tools 
 
-* Java 8 
-* Git
+* Java 8* 
+* Git*
 * Sourcetree
-* Postman
+* Postman*
 * MySQL
 * Sequel Pro
-* IntelliJ
+* IntelliJ*
 * Play Framework
+
+Tools marked with * will be needed during the first training sessions. Please install these first.
 
 ### Java 8
 
