@@ -11,7 +11,7 @@ Training starts 12th December 10.00 in the iMacLab
 **w50**
 
 12-Dec 10-14: Course introduction, Go over programming test, Setting up iMac environment    
-13-Dec 10-14: Git Intro, Introduction to Rest API
+13-Dec 10-14: Git Intro, Introduction to Rest API    
 14-Dec 10-15: Java/Play framework (after agreeing with students)    
 15-Dec 10-15?: Java/Play framework (after agreeing with students)    
 16-Dec 10-13?: Java/Play framework (after agreeing with students)   
