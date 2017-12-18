@@ -18,11 +18,10 @@ Training starts 12th December 10.00 in the iMacLab
 
 **w51**
 
-18-Dec 10-16 JS React framework    
-19-Dec 10-16 JS React framework    
 20-Dec 10-16 JS React framework    
-21-Dec 10-13 Front-end + backend integration, show a bigger example    
-22-Dec 10-12 Project selection and starting project planing     
+21-Dec 10-16 JS React framework    
+22-Dec 10-16 JS React framework    
+22-Dec Project selection and starting project planing     
 
 **w52**
 
