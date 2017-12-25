@@ -23,16 +23,17 @@ The process of planning is often more important then the actual written down pla
 
 ## Example task list
 
-To help you plan your projects and get your going. I will share one possible task list
+To help you plan your projects and get you going. I will share one possible task list
 
 * Make a drawing of the UI on paper. This will help me understand the requirements and agree in the team how the app should work. One drawing of each screen. (use paper, do not get stuck on details). This is also called creating "Mockups"
+* Identify React components from the mockups
 * What domain models will we need? What properties do each model have? Look at the mockups, what kind of objects do you see and what data do each object have? 
 * What REST APIs will we need. Write down the paths
 * Now you can split the team in two - Front-end and backend
 
 **Front-end**
 
-* Create a Git repo on Github, commit the template code (empty React app)
+* Create a Git repo on Github, commit an empty React app
 * Look at the mockups, what React components will be needed? RestaurantList, RestaurantOverview (in list), RestaurantDetail (after clicking on RestaurantOverview), Map (map with pins for each restaurant) etc
 * Implement the RestaurantList and RestaurantOverview using hardcoded data (do not load from server)
 * When this works and it looks good, figure out how to make a call to the rest api to get the data
@@ -40,7 +41,7 @@ To help you plan your projects and get your going. I will share one possible tas
 
 **Backend**
 
-* Create a Git repo in Github, commit the template code (empty Play app) 
+* Create a Git repo in Github, commit the an empty Play app
 * Create your domain objects
 * Read up on Entity annotations. What exists? Witch to use for each property?
 * Write some unit test
