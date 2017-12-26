@@ -4,8 +4,8 @@
 Next physical meeting will be Thursday 11th Jan 10.00 in the iMacLab.
 
 Before we meeting you need to:
-* Select project
-* Plan project
+* Select project 26-Dec
+* Plan project 4-Jan
 
 ***
 
