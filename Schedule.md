@@ -1,7 +1,11 @@
 
 ***
 
-Training starts 12th December 10.00 in the iMacLab
+Next physical meeting will be Thursday 11th Jan 10.00 in the iMacLab.
+
+Before we meeting you need to:
+* Select project
+* Plan project
 
 ***
 
@@ -25,15 +29,23 @@ Training starts 12th December 10.00 in the iMacLab
 
 **w52**
 
+Xmas vacation.
+
 Independent project planing by students
 
 **w1**
 
-??? 10-13 Project reviews        
+Mattias will be traveling.
+
+5-Jan Project reviews (Mattias, maybe we connect on FaceTime to talk)        
 
 ## Project Execution
 
 Project execution starts w2
+
+11-Jan 10-13 Mentor time MacLab    
+12-Jan 10-13 Mentor time MacLab    
+13-Jan 10-13 Mentor time MacLab    
 
 Weekly schedule:    
 Thursday 10-14 Mentor time     
