@@ -23,3 +23,7 @@ Add the line above and restart your server.
 
 From now on the server will set the necessary response headers and the browser will allow your requests.    
 You can look at the response headers in Postman to verify that the headers are set.
+
+## Allowed Hosts Filters
+
+Add explanation.
