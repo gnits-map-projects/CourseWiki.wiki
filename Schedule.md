@@ -1,14 +1,30 @@
 
 ***
 
-Next physical meeting will be Thursday 11th Jan 10.00 in the iMacLab.
+Project conclusion
 
-Before we meeting you need to:
-* Select project 26-Dec
-* Plan project 4-Jan
+Normal schedule:    
+March 8, 9, 19    
+March 15, 16, 17   
+
+March 22 (Thursday) Internal Demo     
+* Practice before the Final Presentation
+* Each team to make a 30 minute demo
+* Audience will provide feedback 
+
+March 23 (Friday)    
+Last session with the complete group.    
+Help you polish on your demos.
+
+March 29 (or 39)    
+Project evaluation and retrospective.     
+Each team 30 minutes feedback to improve course next year.
+
+Done!
+
+I will be handing out a project certificate.
 
 ***
-
 
 ## Training 
 
