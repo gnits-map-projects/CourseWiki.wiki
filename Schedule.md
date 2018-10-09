@@ -1,28 +1,7 @@
 
 ***
 
-Project conclusion
-
-Normal schedule:    
-March 8, 9, 19    
-March 15, 16, 17   
-
-March 22 (Thursday) Internal Demo     
-* Practice before the Final Presentation
-* Each team to make a 30 minute demo
-* Audience will provide feedback 
-
-March 23 (Friday)    
-Last session with the complete group.    
-Help you polish on your demos.
-
-March 29 (or 39)    
-Project evaluation and retrospective.     
-Each team 30 minutes feedback to improve course next year.
-
-Done!
-
-I will be handing out a project certificate.
+__TBD__
 
 ***
 
