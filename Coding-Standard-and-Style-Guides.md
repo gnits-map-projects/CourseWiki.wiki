@@ -1,6 +1,6 @@
 ## Coding Standard and Style Guides
 
-It is very important that everyone the team uses the same:
+It is very important that everyone in the team uses the same:
 * Formatting rules - whitespaces, tabs new lines
 * Style guilds - naming conversions of variable, classes, methods etc
 
@@ -13,7 +13,7 @@ It is very important that everyone the team uses the same:
 
 Ultimately the purpose is about efficiency and letting the team focus on solving the actually problem instead of getting distracted by ugly formatting.
 
-All IDEs offers a builtin formatter that will automatically format the code.
+All IDEs offers a built-in formatter that will automatically format the code.
 
 Each team should agree on the coding standard and style guide they should use.      
 It should be followed by every team members and any deviations pointed out by the team.
