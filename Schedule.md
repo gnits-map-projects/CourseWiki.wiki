@@ -9,56 +9,37 @@ __TBD__
 
 **w50**
 
-12-Dec 10-14: Course introduction, Go over programming test, Setting up iMac environment    
-13-Dec 10-14: Git Intro, Introduction to Rest API    
-14-Dec 10-15: Java/Play framework (after agreeing with students)    
-15-Dec 10-15?: Java/Play framework (after agreeing with students)    
-16-Dec 10-13?: Java/Play framework (after agreeing with students)   
+12-Dec 10-15: Course introduction, Go over programming tests (NEW), Importance of code formatting and style guide (NEW), Setting up iMac environment, Installing necessary tools     
+13-Dec 10-15: Git Intro, JS-React Intro, Continue installations if necessary
 
 **w51**
 
-20-Dec 10-16 JS React framework    
-21-Dec 10-16 JS React framework    
-22-Dec 10-16 JS React framework    
-22-Dec Project selection and starting project planing     
+17-Dec: 10-15 JS React framework     
+18-Dec: 10-15 JS React framework     
+19-Dec: 10-15 JS React framework     
+20-Dec: 10-15 JS React framework     
+21-Dec: 10-15 Spare time     
 
-**w52**
+**w52-w1**
 
-Xmas vacation.
+26-Dec 10-15 Introduction to Rest API, Backend Play framework     
+27-Dec 10-15 Backend Play framework     
+28-Dec 10-15 Backend Play framework     
+29-Dec 10-15 Backend Play framework     
+Maybe move some part to the week after     
 
-Independent project planing by students
+**w2**
 
-**w1**
+Project planing by students      
+1-Jan to 5-Jan: Project planning     
+5-Jan 10-12: Project review      
 
-Mattias will be traveling.
+**w3**
 
-5-Jan Project reviews (Mattias, maybe we connect on FaceTime to talk)        
-
-## Project Execution
-
-Project execution starts w2
-
-11-Jan 10-13 Mentor time MacLab    
-12-Jan 10-13 Mentor time MacLab    
-13-Jan 10-13 Mentor time MacLab    
+w3
+Project execution
 
 Weekly schedule:    
 Thursday 10-14 Mentor time     
 Friday 10-14 Mentor time    
 Saturday 10-13 (one Saturday / per month is off) Mentor time + fun stuff
-
-## Project Demo
-
-_TBD_
-
-## Other
-
-Addition training will be provided throughout the project:
-
-TBD Introduction to maps    
-TBD Editor light training (by Krishnam)   
-TBD Authentication and security    
-TBD How to deploy to internet    
-TBD Communication training     
-
-I am open for suggestions
