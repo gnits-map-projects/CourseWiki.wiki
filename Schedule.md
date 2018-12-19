@@ -7,37 +7,34 @@ __TBD__
 
 ## Training 
 
-**w50**
+**w51**    
 
-12-Dec 10-15: Course introduction, Go over programming tests (NEW), Importance of code formatting and style guide (NEW), Setting up iMac environment, Installing necessary tools     
-13-Dec 10-15: Git Intro, JS-React Intro, Continue installations if necessary
+20-Dec: 10-15 Course introduction, Javascript intro    
+21-Dec: 10-15 React intro    
+22-Dec: 10-12 Go over programming tests (NEW), Importance of code formatting and style guide (NEW), Git Intro, Setting up iMac environment, Installing necessary tools    
 
-**w51**
+**w52**
 
-17-Dec: 10-15 JS React framework     
-18-Dec: 10-15 JS React framework     
-19-Dec: 10-15 JS React framework     
-20-Dec: 10-15 JS React framework     
-21-Dec: 10-15 Spare time     
+(24-Dec 10-14 Spare time)    
+27-Dec 10-15 Introduction to Rest API, Backend Play framework    
+28-Dec 10-15 Backend Play framework    
+29-Dec 10-15 Backend Play framework    
 
-**w52-w1**
+**w1**    
 
-26-Dec 10-15 Introduction to Rest API, Backend Play framework     
-27-Dec 10-15 Backend Play framework     
-28-Dec 10-15 Backend Play framework     
-29-Dec 10-15 Backend Play framework     
-Maybe move some part to the week after     
+(31-Dec 10-15 Backend Play framework Spare time)   
+3-Jan: 10-15 JS React framework     
+4-Jan: 10-15 JS React framework    
+5-Jan: 10-15 JS React framework    
 
-**w2**
+**w2**     
 
-Project planing by students      
-1-Jan to 5-Jan: Project planning     
-5-Jan 10-12: Project review      
+Project planing by students    
+10-Jan 10-13: Project review       
 
 **w3**
 
-w3
-Project execution
+Project execution    
 
 Weekly schedule:    
 Thursday 10-14 Mentor time     
