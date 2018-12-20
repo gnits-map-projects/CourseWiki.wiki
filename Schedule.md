@@ -9,14 +9,14 @@ __TBD__
 
 **w51**    
 
-20-Dec: 10-15 Course introduction, Javascript intro    
-21-Dec: 10-15 React intro    
-22-Dec: 10-12 Go over programming tests (NEW), Importance of code formatting and style guide (NEW), Git Intro, Setting up iMac environment, Installing necessary tools    
+20-Dec: 10-15 Course introduction, Go over programming tests (NEW), Javascript intro    
+21-Dec: 10-15 Importance of code formatting and style guide (NEW), React intro    
+22-Dec: 10-12 Git Intro, Introduction to Rest API, Setting up iMac environment, Installing necessary tools    
 
 **w52**
 
 (24-Dec 10-14 Spare time)    
-27-Dec 10-15 Introduction to Rest API, Backend Play framework    
+27-Dec 10-15 Backend Play framework    
 28-Dec 10-15 Backend Play framework    
 29-Dec 10-15 Backend Play framework    
 
