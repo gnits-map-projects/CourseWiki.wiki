@@ -15,7 +15,7 @@ You need to enable the CORS filer in Play by adding the following line to `appli
 ````
 # Enabled filters are run automatically against Play.
 # CSRFFilter, AllowedHostFilters, and SecurityHeadersFilters are enabled by default.
-#enabled += filters.ExampleFilter
+enabled += filters.ExampleFilter
 enabled += play.filters.cors.CORSFilter
 ````
 
@@ -26,4 +26,9 @@ You can look at the response headers in Postman to verify that the headers are s
 
 ## Allowed Hosts Filters
 
-Add explanation.
+Play provides a filter that lets you configure which hosts can access your application. This is useful to prevent cache poisoning attacks.
+
+````
+#play.filters.hosts.allowed = [".example.com", "localhost:9000"]
+play.filters.hosts.allowed = ["."]
+````
