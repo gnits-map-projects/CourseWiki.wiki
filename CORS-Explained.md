@@ -34,5 +34,6 @@ https://www.playframework.com/documentation/2.6.x/AllowedHostsFilter
 
 ````
 #play.filters.hosts.allowed = [".example.com", "localhost:9000"]
+#Allow all hosts
 play.filters.hosts.allowed = ["."]
 ````
