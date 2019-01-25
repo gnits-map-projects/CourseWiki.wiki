@@ -12,11 +12,13 @@ By default Play does not enable CORS, necessary headers will not be set, and the
 
 You need to enable the CORS filer in Play by adding the following line to `application.conf` file (you only need to add the last line in the text below)
 
+https://www.playframework.com/documentation/2.6.x/CorsFilter
+
 ````
 # Enabled filters are run automatically against Play.
 # CSRFFilter, AllowedHostFilters, and SecurityHeadersFilters are enabled by default.
-enabled += filters.ExampleFilter
-enabled += play.filters.cors.CORSFilter
+play.filters.enabled += filters.ExampleFilter
+play.filters.enabled += play.filters.cors.CORSFilter
 ````
 
 Add the line above and restart your server.
@@ -27,6 +29,8 @@ You can look at the response headers in Postman to verify that the headers are s
 ## Allowed Hosts Filters
 
 Play provides a filter that lets you configure which hosts can access your application. This is useful to prevent cache poisoning attacks.
+
+https://www.playframework.com/documentation/2.6.x/AllowedHostsFilter
 
 ````
 #play.filters.hosts.allowed = [".example.com", "localhost:9000"]
