@@ -49,4 +49,12 @@ To help you plan your projects and get you going. I will share one possible task
 * Start connecting one REST API at the time to the DB, remember to add error handling.
 * etc
 
+**Wireframes**
+
+Creating wireframes can be a very good and practical way of driving requirement.
+It is a very visual, collaborative and fun way to get to the next level of details.
+It will help the team align and work towards the same direction.
+
+[Introduction to Wireframes](https://medium.theuxblog.com/introduction-to-wireframing-and-its-principles-a43b19f97807)
+
 Good luck!
